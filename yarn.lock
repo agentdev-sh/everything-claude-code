@@ -2030,16 +2030,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tar@npm:^7.5.4":
+"tar@https://patch.socket.dev/patch/npm/tar/7.5.13/ca3389c2-c8b6-4a20-8ec2-fe89c03ad8d7/821bf393-4b7d-47a9-83da-619dc31e2499/tar-7.5.13.tgz":
   version: 7.5.13
-  resolution: "tar@npm:7.5.13"
+  resolution: "tar@https://patch.socket.dev/patch/npm/tar/7.5.13/ca3389c2-c8b6-4a20-8ec2-fe89c03ad8d7/821bf393-4b7d-47a9-83da-619dc31e2499/tar-7.5.13.tgz"
   dependencies:
     "@isaacs/fs-minipass": "npm:^4.0.0"
     chownr: "npm:^3.0.0"
     minipass: "npm:^7.1.2"
     minizlib: "npm:^3.1.0"
     yallist: "npm:^5.0.0"
-  checksum: 10c0/5c65b8084799bde7a791593a1c1a45d3d6ee98182e3700b24c247b7b8f8654df4191642abbdb07ff25043d45dcff35620827c3997b88ae6c12040f64bed5076b
+  checksum: 10c0/ccb62c78a3b3cecebabc8069307032ecfa959edf3f9ebb9fd94afaf04c07e625ccb4cbd6c63bee48ea7783fe988ac8fc3badaabcffe358bb069f61a612175aff
   languageName: node
   linkType: hard
 
